@@ -1,0 +1,83 @@
+/travelxplore-frontend
+│
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── videos/
+│   │     ├── page.tsx          // show all videos
+│   │     ├── upload/
+│   │     │      ├── page.tsx   // upload video UI
+│   │
+│   ├── blogs/
+│   │     ├── page.tsx          // show all blogs
+│   │     ├── create/
+│   │     │      ├── page.tsx   // write blog UI
+│   │
+│   ├── creators/
+│   │     ├── [id]/
+│   │     │     ├── page.tsx    // creator profile + videos + blogs
+│
+├── components/
+│   ├── VideoCard.tsx
+│   ├── BlogCard.tsx
+│   ├── CreatorCard.tsx
+│   ├── Navbar.tsx
+│   ├── Sidebar.tsx
+│
+├── utils/
+│   ├── http.ts                 // axios/trpc client
+│   ├── types.ts                // strong TS interfaces
+│
+├── styles/
+│   ├── globals.css
+│
+└── public/
+    ├── thumbnails/
+    └── avatars/
+
+
+
+
+
+################################Backend
+
+/travelxplore-backend
+│
+├── src/
+│   ├── server.ts
+│   ├── config/
+│   │     ├── db.ts
+│   │     ├── env.ts
+│   │
+│   ├── routes/
+│   │     ├── auth.routes.ts
+│   │     ├── video.routes.ts
+│   │     ├── blog.routes.ts
+│   │     ├── creator.routes.ts
+│   │
+│   ├── controllers/
+│   │     ├── auth.controller.ts
+│   │     ├── video.controller.ts
+│   │     ├── blog.controller.ts
+│   │
+│   ├── services/
+│   │     ├── video.service.ts
+│   │     ├── blog.service.ts
+│   │     ├── creator.service.ts
+│   │
+│   ├── models/
+│   │     ├── User.model.ts
+│   │     ├── Video.model.ts
+│   │     ├── Blog.model.ts
+│   │
+│   ├── middlewares/
+│   │     ├── auth.middleware.ts
+│   │     ├── error.middleware.ts
+│   │
+│   ├── utils/
+│   │     ├── fileUpload.ts     // video upload logic
+│   │     ├── response.ts
+│
+├── uploads/
+│   ├── videos/
+│   └── thumbnails/

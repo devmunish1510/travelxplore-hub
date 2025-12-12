@@ -1,0 +1,282 @@
+CONTAINER
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* GROUP */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* LABEL */
+.form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+/* INPUT WRAPPER */
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* BASE INPUT */
+.form-input {
+  width: 100%;
+  padding: 12px 14px 12px 40px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: #2563eb;
+}
+
+/* ICONS */
+.input-icon {
+  position: absolute;
+  left: 12px;
+  width: 18px;
+  height: 18px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.6;
+}
+
+/* Email Icon SVG */
+.email-icon {
+  background-image: url("data:image/svg+xml,%3Csvg fill='gray' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z'/%3E%3Cpath d='M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z'/%3E%3C/svg%3E");
+}
+
+/* Password Icon SVG */
+.password-icon {
+  background-image: url("data:image/svg+xml,%3Csvg fill='gray' stroke='gray' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z'/%3E%3C/svg%3E");
+}
+
+/* SHOW/HIDE PASSWORD BUTTON */
+.password-toggle-btn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #777;
+  font-size: 13px;
+}
+
+/* OPTIONS ROW */
+.options-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* CHECKBOX */
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.checkbox-input {
+  width: 16px;
+  height: 16px;
+}
+
+.checkbox-label {
+  font-size: 14px;
+}
+
+/* FORGOT LINK */
+.forgot-link {
+  font-size: 14px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+  width: 100%;
+  padding: 12px 0;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to right, #2563eb, #4f46e5);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Login - sidebar */
+
+/* MAIN CONTAINER */
+.sidebar-container {
+  width: 100%;
+  padding: 40px;
+  background: linear-gradient(to bottom right, #2563eb, #3730a3);
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .sidebar-container {
+    width: 50%;
+    padding: 60px;
+  }
+}
+
+.sidebar-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* HEADER */
+.sidebar-header {
+  margin-bottom: 40px;
+}
+
+.sidebar-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sidebar-logo-box {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.sidebar-logo-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.sidebar-title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.sidebar-subtitle {
+  font-size: 18px;
+  color: #dbeafe;
+  opacity: 0.9;
+}
+
+/* FEATURES */
+.sidebar-features {
+  margin-bottom: 40px;
+}
+
+.sidebar-features-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.feature-icon-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.feature-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.feature-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.feature-description {
+  font-size: 14px;
+  color: #bfdbfe;
+  opacity: 0.8;
+}
+
+/* FOOTER */
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+.footer-trusted-text {
+  font-size: 14px;
+  color: #bfdbfe;
+  opacity: 0.8;
+}
+
+.footer-badges {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.footer-badge {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* RIGHT SIDE GROWTH BLOCK */
+.footer-right {
+  text-align: right;
+}
+
+.footer-growth-value {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.footer-growth-label {
+  font-size: 12px;
+  color: #bfdbfe;
+  opacity: 0.8;
+}

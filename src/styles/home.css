@@ -1,0 +1,149 @@
+/* ------------------------------------ */
+/*              NAVBAR                  */
+/* ------------------------------------ */
+
+.navbar {
+  width: 100%;
+  padding: 18px 40px;
+  background: #e8f9fd; /* Dim Blue */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #ff1e00; /* Orange */
+}
+
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.nav-logo-main {
+  font-size: 30px;
+  font-weight: 800;
+  color: #ff1e00;
+}
+
+.nav-logo-sub {
+  font-size: 14px;
+  margin-top: -6px;
+  color: #59ce8f;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-menu a {
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #ff1e00;
+}
+
+
+/* ------------------------------------ */
+/*              HERO                    */
+/* ------------------------------------ */
+
+.dashboard-hero {
+  position: relative;
+  height: 80vh;
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dashboard-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.dashboard-hero-content {
+  position: relative;
+  text-align: center;
+}
+
+.dashboard-hero-title {
+  font-size: 64px;
+  font-weight: 800;
+  color: #ff1e00;
+}
+
+.dashboard-hero-subtitle {
+  margin-top: 10px;
+  font-size: 24px;
+  color: #e8f9fd;
+}
+
+
+/* ------------------------------------ */
+/*          PACKAGES SECTION            */
+/* ------------------------------------ */
+.package-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  padding-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+}
+
+.package-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.package-name {
+  margin-top: 14px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.package-subtitle {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #444;
+  margin-top: 4px;
+}
+
+.package-price {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.package-btn {
+  display: block;
+  margin: 14px auto 0;
+  padding: 8px 20px;
+  border-radius: 30px;
+  border: 2px solid #59ce8f; /* your green */
+  background: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.package-btn:hover {
+  background: #59ce8f;
+  color: #fff;
+}

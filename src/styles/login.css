@@ -1,0 +1,267 @@
+/* ============================================================
+   FINAL COLOR SYSTEM FOR YOUR LOGIN UI
+============================================================ */
+:root {
+  --orange-main: #ff1e00;     /* Primary CTA orange */
+  --blue-dim: #e8f9fd;        /* Soft background blue */
+  --green-highlight: #59ce8f; /* Success / highlight */
+
+  --text-dark: #1a1f25;       /* Deep navy for headings */
+  --text-soft: #0080ff;       /* Light gray text */
+  --border-light: #d9e0e3;    /* Soft subtle border */
+  --white: #eee;           /* White */
+  --card-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+
+/* ============================================================
+   RIGHT LOGIN FORM CARD
+============================================================ */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: var(--white);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: var(--card-shadow);
+}
+
+/* LABEL */
+.form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+/* INPUT WRAPPER */
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* INPUT FIELD */
+.form-input {
+  width: 100%;
+  padding: 12px 14px 12px 40px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  background: var(--white);
+  color: var(--text-dark);
+  transition: border 0.2s ease, background 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: var(--orange-main);
+  background: var(--blue-dim);
+}
+
+/* INPUT ICON */
+.input-icon {
+  position: absolute;
+  left: 12px;
+  width: 18px;
+  height: 18px;
+  opacity: 0.8;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+/* PASSWORD TOGGLE */
+.password-toggle-btn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--orange-main);
+}
+
+/* CHECKBOX + OPTIONS */
+.options-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.checkbox-input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green-highlight);
+}
+
+.checkbox-label {
+  font-size: 14px;
+  color: var(--text-soft);
+}
+
+/* FORGOT PASSWORD LINK */
+.forgot-link {
+  font-size: 14px;
+  color: var(--orange-main);
+  text-decoration: none;
+}
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* SUBMIT BUTTON (ORANGE CTA) */
+.submit-btn {
+  width: 100%;
+  padding: 14px 0;
+  font-size: 15px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+
+  background: var(--orange-main);
+  color: white;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* ============================================================
+   LEFT SIDEBAR (MATCHING PRODUCT DESIGN UI)
+============================================================ */
+.sidebar-container {
+  width: 100%;
+  padding: 48px;
+  background: var(--white);
+  border-radius: 20px 0 0 20px;
+  box-shadow: var(--card-shadow);
+}
+
+@media (min-width: 768px) {
+  .sidebar-container {
+    width: 50%;
+    padding: 60px;
+  }
+}
+
+.sidebar-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* HEADER SECTION */
+.sidebar-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sidebar-logo-box {
+  background: var(--blue-dim);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.sidebar-logo-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--orange-main);
+}
+
+.sidebar-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.sidebar-subtitle {
+  font-size: 16px;
+  color: var(--text-soft);
+}
+
+/* FEATURES TITLE */
+.sidebar-features-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--orange-main);
+}
+
+/* FEATURES LIST ITEMS */
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.feature-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.feature-icon-box {
+  background: var(--blue-dim);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.feature-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--orange-main);
+}
+
+.feature-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.feature-description {
+  font-size: 14px;
+  color: var(--text-soft);
+}
+
+/* FOOTER SECTION */
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-light);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* BADGES */
+.footer-badge {
+  background: var(--blue-dim);
+  padding: 6px 10px;
+  margin: 5px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* GROWTH STATS */
+.footer-growth-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--green-highlight);
+}
+
+.footer-growth-label {
+  font-size: 12px;
+  color: var(--text-soft);
+}

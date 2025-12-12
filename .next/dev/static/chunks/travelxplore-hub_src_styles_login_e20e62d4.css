@@ -1,0 +1,243 @@
+/* [project]/travelxplore-hub/src/styles/login.css [app-client] (css) */
+:root {
+  --orange-main: #ff1e00;
+  --blue-dim: #e8f9fd;
+  --green-highlight: #59ce8f;
+  --text-dark: #1a1f25;
+  --text-soft: #0080ff;
+  --border-light: #d9e0e3;
+  --white: #eee;
+  --card-shadow: 0 8px 24px #00000014;
+}
+
+.login-form {
+  background: var(--white);
+  box-shadow: var(--card-shadow);
+  border-radius: 20px;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+  display: flex;
+}
+
+.form-label {
+  color: var(--text-dark);
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input-wrapper {
+  align-items: center;
+  display: flex;
+  position: relative;
+}
+
+.form-input {
+  border: 1px solid var(--border-light);
+  background: var(--white);
+  width: 100%;
+  color: var(--text-dark);
+  border-radius: 12px;
+  padding: 12px 14px 12px 40px;
+  font-size: 15px;
+  transition: border .2s, background .2s;
+}
+
+.form-input:focus {
+  border-color: var(--orange-main);
+  background: var(--blue-dim);
+}
+
+.input-icon {
+  opacity: .8;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  left: 12px;
+}
+
+.password-toggle-btn {
+  cursor: pointer;
+  color: var(--orange-main);
+  background: none;
+  border: none;
+  font-size: 13px;
+  position: absolute;
+  right: 12px;
+}
+
+.options-row {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.checkbox-input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green-highlight);
+}
+
+.checkbox-label {
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+.forgot-link {
+  color: var(--orange-main);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.submit-btn {
+  cursor: pointer;
+  background: var(--orange-main);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  padding: 14px 0;
+  font-size: 15px;
+  font-weight: 700;
+  transition: opacity .2s, transform .2s;
+}
+
+.submit-btn:hover {
+  opacity: .9;
+  transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.sidebar-container {
+  background: var(--white);
+  width: 100%;
+  box-shadow: var(--card-shadow);
+  border-radius: 20px 0 0 20px;
+  padding: 48px;
+}
+
+@media (min-width: 768px) {
+  .sidebar-container {
+    width: 50%;
+    padding: 60px;
+  }
+}
+
+.sidebar-inner {
+  flex-direction: column;
+  height: 100%;
+  display: flex;
+}
+
+.sidebar-logo-row {
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  display: flex;
+}
+
+.sidebar-logo-box {
+  background: var(--blue-dim);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.sidebar-logo-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--orange-main);
+}
+
+.sidebar-title {
+  color: var(--text-dark);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.sidebar-subtitle {
+  color: var(--text-soft);
+  font-size: 16px;
+}
+
+.sidebar-features-title {
+  color: var(--orange-main);
+  margin-bottom: 24px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.features-list {
+  flex-direction: column;
+  gap: 20px;
+  display: flex;
+}
+
+.feature-item {
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+}
+
+.feature-icon-box {
+  background: var(--blue-dim);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.feature-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--orange-main);
+}
+
+.feature-title {
+  color: var(--text-dark);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.feature-description {
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+.sidebar-footer {
+  border-top: 1px solid var(--border-light);
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 32px;
+  display: flex;
+}
+
+.footer-badge {
+  background: var(--blue-dim);
+  border-radius: 8px;
+  margin: 5px;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.footer-growth-value {
+  color: var(--green-highlight);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.footer-growth-label {
+  color: var(--text-soft);
+  font-size: 12px;
+}
+
+/*# sourceMappingURL=travelxplore-hub_src_styles_login_e20e62d4.css.map*/
