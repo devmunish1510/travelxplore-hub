@@ -1,12 +1,12 @@
-import LoginPage from '@/login/page'
-// import Dashboard from '@/components/dashboard/page'
+// import LoginPage from '@/login/page'
+import Dashboard from '@/app/dashboard/page'
 import React from 'react'
 
 const page = () => {
   return (
     <>
-    <LoginPage />
-    {/* <Dashboard /> */}
+    {/* <LoginPage /> */}
+    <Dashboard />
     </>
   )
 }

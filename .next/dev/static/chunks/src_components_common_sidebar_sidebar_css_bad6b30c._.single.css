@@ -1,0 +1,61 @@
+/* [project]/src/components/common/sidebar/sidebar.css [app-client] (css) */
+.sidebar {
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-right: 1px solid var(--border-light);
+  background: #fff;
+  flex-direction: column;
+  width: 30vw;
+  min-width: 280px;
+  height: 100vh;
+  padding: 32px 24px;
+  display: flex;
+  box-shadow: 8px 0 24px #0000000a;
+}
+
+.sidebar-logo {
+  margin-bottom: 48px;
+}
+
+.logo-main {
+  color: var(--purple-main);
+  font-size: 22px;
+  font-weight: 700;
+  display: block;
+}
+
+.logo-sub {
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+.sidebar-nav {
+  flex-direction: column;
+  gap: 14px;
+  display: flex;
+}
+
+.sidebar-link {
+  color: var(--text-dark);
+  background: none;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all .25s;
+}
+
+.sidebar-link:hover {
+  background: #967bb614;
+  transform: translateX(4px);
+  box-shadow: 0 6px 14px #00000014;
+}
+
+.sidebar-link.active {
+  color: var(--purple-main);
+  background: #967bb626;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px #967bb64d;
+}
+
+/*# sourceMappingURL=src_components_common_sidebar_sidebar_css_bad6b30c._.single.css.map*/

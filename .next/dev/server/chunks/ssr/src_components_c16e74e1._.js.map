@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/sahilrana/Desktop/new/WEBK/frontend/travelxplore-hub/src/components/modals/modal.tsx"],"sourcesContent":["'use client';\r\n\r\nexport default function Modal({\r\n  open,\r\n  onClose,\r\n}: {\r\n  open: boolean;\r\n  onClose: () => void;\r\n}) {\r\n  if (!open) return null;\r\n\r\n  return (\r\n    <div className=\"backdrop\">\r\n      <div className=\"modal\">\r\n        <h2>Modal Content</h2>\r\n        <button onClick={onClose}>Close</button>\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;AAAA;;AAEe,SAAS,MAAM,EAC5B,IAAI,EACJ,OAAO,EAIR;IACC,IAAI,CAAC,MAAM,OAAO;IAElB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;8BAAG;;;;;;8BACJ,8OAAC;oBAAO,SAAS;8BAAS;;;;;;;;;;;;;;;;;AAIlC"}}]
+}

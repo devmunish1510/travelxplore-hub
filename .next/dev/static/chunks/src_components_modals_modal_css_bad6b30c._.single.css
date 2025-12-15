@@ -1,0 +1,227 @@
+/* [project]/src/components/modals/modal.css [app-client] (css) */
+.modal-backdrop {
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  background: #0009;
+  justify-content: center;
+  align-items: center;
+  animation: .3s ease-out fadeIn;
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.modal {
+  background: #fff;
+  border-radius: 16px;
+  width: 95%;
+  max-width: 550px;
+  max-height: 85vh;
+  padding: 2rem;
+  animation: .4s cubic-bezier(.34, 1.56, .64, 1) slideUp;
+  position: relative;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px #0000004d;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal::-webkit-scrollbar-track {
+  background: none;
+}
+
+.modal::-webkit-scrollbar-thumb {
+  background: #e0e0e0;
+  border-radius: 3px;
+}
+
+.modal::-webkit-scrollbar-thumb:hover {
+  background: #b0b0b0;
+}
+
+.modal-header {
+  border-bottom: 2px solid #f0f0f0;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  display: flex;
+}
+
+.modal h2 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.modal-close {
+  cursor: pointer;
+  color: #999;
+  background: none;
+  border: none;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  font-size: 1.5rem;
+  transition: all .3s;
+  display: flex;
+}
+
+.modal-close:hover {
+  color: #333;
+  background: #f0f0f0;
+  transform: rotate(90deg);
+}
+
+.modal-content {
+  margin-bottom: 1.5rem;
+}
+
+.modal input, .modal textarea {
+  background: #f9f9f9;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: .875rem 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all .3s;
+}
+
+.modal input:focus, .modal textarea:focus {
+  background: #fff;
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 0 3px #667eea1a;
+}
+
+.modal input::placeholder, .modal textarea::placeholder {
+  color: #999;
+}
+
+.modal textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: inherit;
+}
+
+.file-input {
+  cursor: pointer;
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%) !important;
+  border: 2px dashed #667eea !important;
+}
+
+.file-input:hover {
+  background: linear-gradient(135deg, #f0f4f8 0%, #bdd7f0 100%) !important;
+}
+
+.modal-actions {
+  border-top: 2px solid #f0f0f0;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  display: flex;
+}
+
+.btn-cancel, .btn-submit {
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  border: none;
+  border-radius: 10px;
+  padding: .875rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all .3s;
+}
+
+.btn-cancel {
+  color: #333;
+  background: #f0f0f0;
+  border: 2px solid #0000;
+}
+
+.btn-cancel:hover {
+  color: #666;
+  background: #fff;
+  border-color: #e0e0e0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px #00000014;
+}
+
+.btn-cancel:active {
+  transform: translateY(0);
+}
+
+.btn-submit {
+  color: #fff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px #667eea66;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px #667eea99;
+}
+
+.btn-submit:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px #667eea66;
+}
+
+@media (max-width: 600px) {
+  .modal {
+    width: 90%;
+    padding: 1.5rem;
+  }
+
+  .modal h2 {
+    font-size: 1.4rem;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+    gap: .75rem;
+  }
+
+  .btn-cancel, .btn-submit {
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=src_components_modals_modal_css_bad6b30c._.single.css.map*/

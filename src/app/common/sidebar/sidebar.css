@@ -1,0 +1,125 @@
+/* =========================
+   SIDEBAR LAYOUT (STABLE)
+   ========================= */
+
+.sidebar {
+  /* Layout safety */
+  flex: 0 0 20%;
+  max-width: 20%;
+  height: 100vh;
+
+  /* Visuals */
+  background-color: #ffffff;
+  border-right: 1px solid var(--border-light);
+  box-shadow: 4px 0 16px rgba(0, 0, 0, 0.05);
+
+  /* Spacing */
+  padding: 28px 20px;
+
+  /* Structure */
+  display: flex;
+  flex-direction: column;
+
+  /* Prevent layout bugs */
+  overflow: hidden;
+}
+
+/* =========================
+   LOGO
+   ========================= */
+
+.sidebar-logo {
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+
+.logo-main {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--purple-main);
+}
+
+.logo-sub {
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+/* =========================
+   NAVIGATION
+   ========================= */
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* =========================
+   LINKS (BASE)
+   ========================= */
+
+.sidebar-link {
+  display: block;
+
+  padding: 12px 16px;
+  border-radius: 10px;
+
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--text-dark);
+
+  /* Animation safety */
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+
+  /* Prevent layout jump */
+  transform: translateX(0);
+}
+
+/* =========================
+   HOVER (NO JITTER)
+   ========================= */
+
+.sidebar-link:hover {
+  background-color: rgba(150, 123, 182, 0.08);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   ACTIVE STATE (CLEAR + STABLE)
+   ========================= */
+
+.sidebar-link.active {
+  background-color: rgba(150, 123, 182, 0.15);
+  color: var(--purple-main);
+  font-weight: 600;
+
+  /* Visual indicator without resizing */
+  box-shadow: inset 3px 0 0 var(--purple-main);
+}
+
+/* =========================
+   KEYBOARD ACCESSIBILITY
+   ========================= */
+
+.sidebar-link:focus-visible {
+  outline: 2px solid var(--purple-main);
+  outline-offset: 2px;
+}
+
+/* =========================
+   RESPONSIVE SAFETY
+   ========================= */
+
+/* Prevent sidebar from being unusable on small screens */
+@media (max-width: 1024px) {
+  .sidebar {
+    flex: 0 0 240px;
+    max-width: 240px;
+  }
+}

@@ -1,0 +1,33 @@
+[00:00:03.063] Server  LOG      ✓ Ready in 2.2s
+[00:00:06.841] Server  LOG      ○ Compiling /blogs ...
+[00:01:17.362] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:23.848] Browser ERROR   Failed to load destinations: {}
+[00:01:26.271] Browser LOG     BLOG SUBMITTED: {"author":"bvdfbvdfbv","coverImage":"bsfbvsffb","date":"sbvsbvs","excerpt":"fvsfvbd","title":"fvfv"}
+[00:03:22.529] Server  LOG      ✓ Compiled in 116ms
+[00:03:52.767] Server  LOG      ✓ Compiled in 146ms
+[00:03:54.528] Server  LOG      ✓ Compiled in 105ms
+[00:04:02.887] Server  LOG      ✓ Compiled in 88ms
+[00:05:49.991] Server  LOG      ✓ Compiled in 149ms
+[00:06:04.984] Server  LOG      ✓ Compiled in 297ms
+[00:06:05.840] Server  LOG      ✓ Compiled in 195ms
+[00:06:36.492] Server  LOG      ✓ Compiled in 103ms
+[00:06:38.392] Browser ERROR   ./src/components/modals/createcontentmodal.tsx:61:1
+Parsing ecmascript source code failed
+  59 |   );
+  60 | }
+> 61 | }
+     | ^
+  62 |
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./src/components/modals/createcontentmodal.tsx
+    ./src/app/layout.tsx
+[00:07:07.314] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:09.954] Browser LOG     BLOG SUBMITTED: {}
+[00:07:19.853] Browser LOG     BLOG SUBMITTED: {"author":"vrv","coverImage":{},"date":"vbev","excerpt":"ervev","title":"dfevev"}
+[00:07:21.404] Browser LOG     BLOG SUBMITTED: {"author":"vrv","coverImage":{},"date":"vbev","excerpt":"ervev","title":"dfevev"}
+[00:11:46.522] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:53.043] Browser ERROR   Failed to load destinations: {}

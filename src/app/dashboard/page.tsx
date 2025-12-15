@@ -9,9 +9,9 @@ import {
   CarouselContent,
   CarouselNext,
   CarouselPrevious
-} from "../ui-carousel/carousel";
+} from "../../components/ui-carousel/carousel";
 
-import { CarouselItem } from "../ui-carousel/carousel-item"
+import { CarouselItem } from "../../components/ui-carousel/carousel-item"
 
 // Types
 interface Destination {
@@ -23,7 +23,6 @@ interface Destination {
 
 export default function Dashboard() {
   const [destinations, setDestinations] = useState<Destination[]>([]);
-
   // Fetch destination data from backend
   useEffect(() => {
     async function fetchDestinations() {

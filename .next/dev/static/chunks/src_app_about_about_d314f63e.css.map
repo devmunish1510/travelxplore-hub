@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/sahilrana/Desktop/new/WEBK/frontend/travelxplore-hub/src/app/about/about.css"],"sourcesContent":[".about-page {\r\n  padding: 48px;\r\n  max-width: 1100px;\r\n}\r\n\r\n.about-section {\r\n  margin-bottom: 48px;\r\n}\r\n\r\n.about-section h1,\r\n.about-section h2 {\r\n  font-size: 28px;\r\n  margin-bottom: 12px;\r\n  color: var(--text-dark);\r\n}\r\n\r\n.about-section p {\r\n  max-width: 720px;\r\n  font-size: 16px;\r\n  color: #555;\r\n  line-height: 1.6;\r\n}\r\n\r\n/* KEY PLAYERS */\r\n.key-players-grid {\r\n  display: grid;\r\n  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));\r\n  gap: 24px;\r\n  margin-top: 24px;\r\n}\r\n\r\n.key-player-card {\r\n  background: #ffffff;\r\n  padding: 20px 22px;\r\n  border-radius: 12px;\r\n  box-shadow: var(--card-shadow);\r\n  border-left: 4px solid var(--purple-main);\r\n}\r\n\r\n.key-player-card h3 {\r\n  font-size: 18px;\r\n  margin-bottom: 8px;\r\n  color: var(--text-dark);\r\n}\r\n\r\n.key-player-card p {\r\n  font-size: 14px;\r\n  color: #666;\r\n  line-height: 1.5;\r\n}\r\n"],"names":[],"mappings":"AAAA;;;;;AAKA;;;;AAIA;;;;;;AAOA;;;;;;;AAQA;;;;;;;AAOA;;;;;;;;AAQA;;;;;;AAMA"}}]
+}

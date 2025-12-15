@@ -1,0 +1,102 @@
+/* [project]/src/components/blogs/blog-list.css [app-client] (css) */
+:root {
+  --orange-main: #967bb6;
+  --blue-dim: #e8f9fd;
+  --green-highlight: #59ce8f;
+  --text-dark: #1a1f25;
+  --text-soft: #0080ff;
+  --border-light: #d9e0e3;
+  --white: #eee;
+  --card-shadow: 0 8px 24px #00000014;
+}
+
+.blog-list {
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.blog-list-header {
+  margin-bottom: 32px;
+}
+
+.blog-list-header h1 {
+  color: var(--text-dark);
+  margin-bottom: 6px;
+  font-size: 28px;
+}
+
+.blog-list-header p {
+  color: var(--text-soft);
+}
+
+.blog-list-top {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.add-blog-btn {
+  color: #fff;
+  cursor: pointer;
+  letter-spacing: .3px;
+  background-color: #967bb6;
+  border: none;
+  border-radius: 12px;
+  margin-left: 16px;
+  padding: 10px 24px;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color .2s, transform .15s, box-shadow .15s;
+}
+
+.blog-grid {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  display: grid;
+}
+
+.blog-card {
+  box-shadow: var(--card-shadow);
+  background: #fff;
+  border-radius: 14px;
+  transition: transform .25s, box-shadow .25s;
+  overflow: hidden;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px #0000001f;
+}
+
+.blog-image {
+  object-fit: cover;
+  width: 100%;
+  height: 180px;
+}
+
+.blog-content {
+  padding: 16px;
+}
+
+.blog-content h3 {
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.blog-excerpt {
+  color: #555;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.blog-meta {
+  color: #888;
+  gap: 6px;
+  font-size: 13px;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_components_blogs_blog-list_735e36b8.css.map*/

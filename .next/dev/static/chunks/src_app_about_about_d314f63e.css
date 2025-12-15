@@ -1,0 +1,51 @@
+/* [project]/src/app/about/about.css [app-client] (css) */
+.about-page {
+  max-width: 1100px;
+  padding: 48px;
+}
+
+.about-section {
+  margin-bottom: 48px;
+}
+
+.about-section h1, .about-section h2 {
+  color: var(--text-dark);
+  margin-bottom: 12px;
+  font-size: 28px;
+}
+
+.about-section p {
+  color: #555;
+  max-width: 720px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.key-players-grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+  display: grid;
+}
+
+.key-player-card {
+  box-shadow: var(--card-shadow);
+  border-left: 4px solid var(--purple-main);
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 22px;
+}
+
+.key-player-card h3 {
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.key-player-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/*# sourceMappingURL=src_app_about_about_d314f63e.css.map*/
