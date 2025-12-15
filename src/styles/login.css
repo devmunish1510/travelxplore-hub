@@ -2,7 +2,7 @@
    FINAL COLOR SYSTEM FOR YOUR LOGIN UI
 ============================================================ */
 :root {
-  --orange-main: #ff1e00;     /* Primary CTA orange */
+  --orange-main: rgb(150, 123, 182);;     /* Primary CTA orange */
   --blue-dim: #e8f9fd;        /* Soft background blue */
   --green-highlight: #59ce8f; /* Success / highlight */
 

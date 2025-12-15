@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/sahilrana/Desktop/new/WEBK/travelxplore-hub/src/app/page.tsx"],"sourcesContent":["// import LoginPage from '@/login/page'\nimport React from 'react'\n\nconst page = () => {\n  return (\n    <>\n    {/* <LoginPage /> */}\n    <Dashboard />\n    </>\n  )\n}\n\nexport default page"],"names":[],"mappings":"AAAA,uCAAuC;;;;;;;AAGvC,MAAM,OAAO;IACX,qBACE;kBAEA,cAAA,qQAAC;;;;;;AAGL;uCAEe"}}]
-}

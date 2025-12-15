@@ -9,7 +9,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 3px solid #ff1e00; /* Orange */
+  border-bottom: 3px solid  rgb(150, 123, 182);; /* Orange */
 }
 
 .nav-logo {
@@ -21,7 +21,7 @@
 .nav-logo-main {
   font-size: 30px;
   font-weight: 800;
-  color: #ff1e00;
+  color:  rgb(150, 123, 182);;
 }
 
 .nav-logo-sub {
